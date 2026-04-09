@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "es2025",
+    "lib": ["es2025", "DOM"],
+    "module": "ESNext",
+    "types": ["cypress", "node"],
+
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "ignoreDeprecations": "6.0",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+
+    "paths": {
+      "@support/*": ["./support/*"],
+      "@fixtures/*": ["./fixtures/*"],
+      "@pages/*": ["./support/pages/*"]
+    }
+  },
+
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
+}
